@@ -1,5 +1,7 @@
 # Retail Data Engineering & Sales Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liaamiraa/retail-data-engineering-analysis/blob/main/retail-data-engineering-analysis.ipynb)
+
 A data engineering project focused on transforming raw retail transaction data into structured analytical datasets using Python, Pandas, and DuckDB SQL.
 
 ## Project Overview
