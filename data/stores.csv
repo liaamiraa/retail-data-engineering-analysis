@@ -1,0 +1,101 @@
+store_id,store_name,store_type,city,province,region,opening_date,latitude,longitude,manager_id,is_active
+S001,UBL Retail Malang 1,Physical,Malang,Jawa Timur,Jawa Timur,2017-09-16,-7.3197662,112.5609664,MGR0001,1
+S002,UBL Retail Jakarta Selatan 2,Physical,Jakarta Selatan,DKI Jakarta,Jabodetabek,2023-07-12,-6.1621361,106.8201605,MGR0002,1
+S003,UBL Retail Makassar 3,Flagship,Makassar,Sulawesi Selatan,Sulawesi,2019-09-20,-5.1185906,119.4888116,MGR0003,1
+S004,UBL Retail Jakarta Selatan 4,Flagship,Jakarta Selatan,DKI Jakarta,Jabodetabek,2017-09-15,-6.3756357,106.6968523,MGR0004,0
+S005,UBL Retail Palembang 5,Mini,Palembang,Sumatera Selatan,Sumatera,2015-09-30,-3.1362586,104.7497421,MGR0005,1
+S006,UBL Retail Bantul 6,Physical,Bantul,DI Yogyakarta,Jawa Tengah,2023-10-09,-7.7842116,110.4178236,MGR0006,1
+S007,UBL Retail Makassar 7,Physical,Makassar,Sulawesi Selatan,Sulawesi,2021-09-11,-5.0856065,119.4531288,MGR0007,1
+S008,UBL Retail Surakarta 8,Physical,Surakarta,Jawa Tengah,Jawa Tengah,2023-08-12,-7.2194313,110.3489496,MGR0008,1
+S009,UBL Retail Bandung 9,Physical,Bandung,Jawa Barat,Jawa Barat,2021-12-20,-6.7527734,107.5594463,MGR0009,1
+S010,UBL Retail Makassar 10,Mini,Makassar,Sulawesi Selatan,Sulawesi,2019-11-11,-5.0069744,119.0668986,MGR0010,1
+S011,UBL Retail Palembang 11,Physical,Palembang,Sumatera Selatan,Sumatera,2023-10-07,-2.8180121,104.8677591,MGR0011,1
+S012,UBL Retail Medan 12,Physical,Medan,Sumatera Utara,Sumatera,2021-01-13,3.6859909,98.4754896,MGR0012,1
+S013,UBL Retail Surakarta 13,Physical,Surakarta,Jawa Tengah,Jawa Tengah,2015-12-14,-6.920133,110.5374797,MGR0013,1
+S014,UBL Retail Malang 14,Physical,Malang,Jawa Timur,Jawa Timur,2021-05-13,-7.4112667,112.5515268,MGR0014,1
+S015,UBL Retail Semarang 15,Flagship,Semarang,Jawa Tengah,Jawa Tengah,2019-07-22,-7.0176538,110.3652959,MGR0015,1
+S016,UBL Retail Bogor 16,Physical,Bogor,Jawa Barat,Jawa Barat,2018-11-09,-7.0357838,107.8642374,MGR0016,1
+S017,UBL Retail Bantul 17,Mini,Bantul,DI Yogyakarta,Jawa Tengah,2022-07-29,110.373616,-7.8584845,MGR0017,1
+S018,UBL Retail Palembang 18,Physical,Palembang,Sumatera Selatan,Sumatera,2022-05-09,-2.933346,104.7027084,MGR0018,1
+S019,UBL Retail Medan 19,Mini,Medan,Sumatera Utara,Sumatera,2019-08-01,3.8899374,98.535765,MGR0019,1
+S020,UBL Retail Yogyakarta 20,Mini,Yogyakarta,DI Yogyakarta,Jawa Tengah,2017-07-03,-7.8928235,110.4439835,MGR0020,1
+S021,UBL Retail Medan 21,Physical,Medan,Sumatera Utara,Sumatera,2016-09-14,3.4342478,98.688708,MGR0021,1
+S022,UBL Retail Bogor 22,Physical,Bogor,Jawa Barat,Jawa Barat,2015-02-03,-6.9610859,107.3942911,MGR0022,1
+S023,UBL Retail Yogyakarta 23,Physical,Yogyakarta,DI Yogyakarta,Jawa Tengah,2016-09-08,-7.8572905,110.6557429,MGR0023,1
+S024,UBL Retail Depok 24,Mini,Depok,Jawa Barat,Jawa Barat,2019-11-07,-7.0253247,107.5807401,MGR0024,1
+S025,UBL Retail Palembang 25,Physical,Palembang,Sumatera Selatan,Sumatera,2021-11-17,-2.9327766,104.7594527,MGR0025,1
+S026,UBL Retail Semarang 26,Mini,Semarang,Jawa Tengah,Jawa Tengah,2021-11-02,-6.8750775,110.3861988,MGR0026,1
+S027,UBL Retail Tangerang Selatan 27,Physical,Tangerang Selatan,Banten,Jabodetabek,2018-11-05,-6.3186052,106.5546491,MGR0027,1
+S028,UBL Retail Bantul 28,Physical,Bantul,DI Yogyakarta,Jawa Tengah,2016-04-21,-7.8124342,110.4791701,MGR0028,1
+S029,UBL Retail Deli Serdang 29,Physical,Deli Serdang,Sumatera Utara,Sumatera,2017-06-22,3.629444,98.7251578,MGR0029,1
+S030,UBL Retail Kediri 30,Physical,Kediri,Jawa Timur,Jawa Timur,2021-03-16,-7.3272836,112.749869,MGR0030,1
+S031,UBL Retail Semarang 31,Physical,Semarang,Jawa Tengah,Jawa Tengah,2018-10-22,-6.9554796,110.4074319,MGR0031,1
+S032,UBL Retail Makassar 32,Physical,Makassar,Sulawesi Selatan,Sulawesi,2017-05-09,-5.1200099,119.5394925,MGR0032,1
+S033,UBL Retail Jakarta Barat 33,Flagship,Jakarta Barat,DKI Jakarta,Jabodetabek,2018-10-18,-6.300463,106.9309367,MGR0033,1
+S034,UBL Retail Cilegon 34,Physical,Cilegon,Banten,Jabodetabek,2016-08-07,-6.3031425,106.6879337,MGR0034,1
+S035,UBL Retail Makassar 35,Physical,Makassar,Sulawesi Selatan,Sulawesi,2019-06-20,-5.1917384,119.362694,MGR0035,1
+S036,UBL Retail Makassar 36,Mini,Makassar,Sulawesi Selatan,Sulawesi,2015-10-21,-5.1563662,119.5090072,MGR0036,1
+S037,UBL Retail Badung 37,Physical,Badung,Bali,Bali-Nusra,2019-07-28,-8.535141,115.1007798,MGR0037,1
+S038,UBL Retail Deli Serdang 38,Mini,Deli Serdang,Sumatera Utara,Sumatera,2018-02-16,3.5772531,98.6302912,MGR0038,1
+S039,UBL Retail Bogor 39,Mini,Bogor,Jawa Barat,Jawa Barat,2022-12-11,-6.5845372,107.7541257,MGR0039,1
+S040,UBL Retail Palembang 40,Physical,Palembang,Sumatera Selatan,Sumatera,2018-09-06,-2.8969392,104.7336023,MGR0040,1
+S041,UBL Retail Badung 41,Physical,Badung,Bali,Bali-Nusra,2016-11-29,-8.6262695,115.0043865,MGR0041,1
+S042,UBL Retail Jakarta Barat 42,Physical,Jakarta Barat,DKI Jakarta,Jabodetabek,2020-10-25,-6.2906136,106.9358141,MGR0042,1
+S043,UBL Retail Jakarta Pusat 43,Mini,Jakarta Pusat,DKI Jakarta,Jabodetabek,2018-05-10,-6.1978805,106.832264,MGR0043,1
+S044,UBL Retail Makassar 44,Physical,Makassar,Sulawesi Selatan,Sulawesi,2018-05-29,-5.0770452,119.3194147,MGR0044,1
+S045,UBL Retail Palembang 45,Physical,Palembang,Sumatera Selatan,Sumatera,2017-01-13,-3.1159316,104.7363301,MGR0045,1
+S046,UBL Retail Jakarta Barat 46,Flagship,Jakarta Barat,DKI Jakarta,Jabodetabek,2018-02-10,-6.1792587,106.7601839,MGR0046,1
+S047,UBL Retail Bantul 47,Physical,Bantul,DI Yogyakarta,Jawa Tengah,2015-12-31,-7.816402,110.4590959,MGR0047,1
+S048,UBL Retail Sleman 48,Physical,Sleman,DI Yogyakarta,Jawa Tengah,2016-01-03,-7.7413588,110.6331622,MGR0048,1
+S049,UBL Retail Bogor 49,Physical,Bogor,Jawa Barat,Jawa Barat,2016-05-26,-6.7583847,107.7483792,MGR0049,1
+S050,UBL Retail Jakarta Selatan 50,Physical,Jakarta Selatan,DKI Jakarta,Jabodetabek,2018-09-21,-6.1265318,106.9019767,MGR0050,1
+S051,UBL Retail Makassar 51,Flagship,Makassar,Sulawesi Selatan,Sulawesi,2020-09-09,-5.1098841,119.3490804,MGR0051,1
+S052,UBL Retail Makassar 52,Mini,Makassar,Sulawesi Selatan,Sulawesi,2015-04-20,-4.9108196,119.209392,MGR0052,1
+S053,UBL Retail Jakarta Selatan 53,Physical,Jakarta Selatan,DKI Jakarta,Jabodetabek,2022-09-30,-6.2348533,106.6243492,MGR0053,1
+S054,UBL Retail Bandung 54,Physical,Bandung,Jawa Barat,Jawa Barat,2020-04-09,-6.9498246,107.4825758,MGR0054,1
+S055,UBL Retail Makassar 55,Physical,Makassar,Sulawesi Selatan,Sulawesi,2023-08-14,-5.2597464,119.594826,MGR0055,1
+S056,UBL Retail Jakarta Timur 56,Flagship,Jakarta Timur,DKI Jakarta,Jabodetabek,2017-09-21,-6.2082971,106.7561146,MGR0056,1
+S057,UBL Retail Sleman 57,Flagship,Sleman,DI Yogyakarta,Jawa Tengah,2022-09-24,-7.7503736,110.412822,MGR0057,1
+S058,UBL Retail Magelang 58,Physical,Magelang,Jawa Tengah,Jawa Tengah,2020-07-06,-6.9438788,110.3310078,MGR0058,1
+S059,UBL Retail Serang 59,Physical,Serang,Banten,Jabodetabek,2016-03-04,-6.2172542,106.497522,MGR0059,1
+S060,UBL Retail Bekasi 60,Physical,BEKASI,Jawa Barat,Jawa Barat,2022-12-22,-7.0289451,107.5192585,MGR0060,1
+S061,UBL Retail Bandung 61,Physical,Bandung,Jawa Barat,Jawa Barat,2016-10-06,-6.9352716,107.6958816,MGR0061,1
+S062,UBL Retail Jakarta Selatan 62,Mini,Jakarta Selatan,DKI Jakarta,Jabodetabek,2019-08-06,-6.1843118,106.6639394,MGR0062,1
+S063,UBL Retail Yogyakarta 63,Physical,Yogyakarta,DI Yogyakarta,Jawa Tengah,2019-11-15,-7.6910051,110.3436103,MGR0063,1
+S064,UBL Retail Jakarta Pusat 64,Physical,Jakarta Pusat,DKI Jakarta,Jabodetabek,2020-07-31,-6.1445612,106.6414512,MGR0064,1
+S065,UBL Retail Bogor 65,Mini,Bogor,Jawa Barat,Jawa Barat,2017-06-06,-6.7338705,107.5882578,MGR0065,1
+S066,UBL Retail Jakarta Utara 66,Physical,Jakarta Utara,DKI Jakarta,Jabodetabek,2016-11-14,-6.2288288,106.894026,MGR0066,1
+S067,UBL Retail Palembang 67,Flagship,Palembang,Sumatera Selatan,Sumatera,2015-11-19,-3.0903005,104.6708178,MGR0067,1
+S068,UBL Retail Yogyakarta 68,Mini,Yogyakarta,DI Yogyakarta,Jawa Tengah,2022-06-14,-7.899645,110.4627521,MGR0068,0
+S069,UBL Retail Yogyakarta 69,Flagship,Yogyakarta,DI Yogyakarta,Jawa Tengah,2018-09-14,-7.9312825,110.5151848,MGR0069,0
+S070,UBL Retail Cilegon 70,Physical,CILEGON,Banten,Jabodetabek,2016-01-10,-6.3562064,106.5452104,MGR0070,1
+S071,UBL Retail Kediri 71,Physical,Kediri,Jawa Timur,Jawa Timur,2023-06-10,-7.1148619,112.7401522,MGR0071,1
+S072,UBL Retail Makassar 72,Physical,Makassar,Sulawesi Selatan,Sulawesi,2016-02-18,-5.0254329,119.3846666,MGR0072,1
+S073,UBL Retail Makassar 73,Flagship,Makassar,Sulawesi Selatan,Sulawesi,2021-05-29,-5.2994948,119.4860242,MGR0073,1
+S074,UBL Retail Semarang 74,Physical,Semarang,Jawa Tengah,Jawa Tengah,2015-03-28,-7.2382173,110.4698901,MGR0074,1
+S075,UBL Retail Surabaya 75,Flagship,Surabaya,Jawa Timur,Jawa Timur,2015-09-06,-7.1805992,112.7011193,MGR0075,1
+S076,UBL Retail Medan 76,Physical,Medan,Sumatera Utara,Sumatera,2016-12-27,3.6631625,98.7041106,MGR0076,1
+S077,UBL Retail Surakarta 77,Physical,Surakarta,Jawa Tengah,Jawa Tengah,2018-12-15,-6.9068424,110.263636,MGR0077,1
+S078,UBL Retail Sleman 78,Physical,Sleman,DI Yogyakarta,Jawa Tengah,2017-02-15,-7.9629822,110.4410073,MGR0078,1
+S079,UBL Retail Makassar 79,Mini,Makassar,Sulawesi Selatan,Sulawesi,2023-07-20,-5.0725359,119.4294854,MGR0079,1
+S080,UBL Retail Surakarta 80,Physical,Surakarta,Jawa Tengah,Jawa Tengah,2022-09-19,-7.0459368,110.5041061,MGR0080,1
+S081,UBL Retail Medan 81,Physical,Medan,Sumatera Utara,Sumatera,2016-10-09,3.464079,98.6261786,MGR0081,0
+S082,UBL Retail Badung 82,Physical,Badung,Bali,Bali-Nusra,2017-10-12,-8.6004261,115.2465061,MGR0082,1
+S083,UBL Retail Bandung 83,Mini,Bandung,Jawa Barat,Jawa Barat,2021-10-19,-6.8928184,107.7822786,MGR0083,1
+S084,UBL Retail Palembang 84,Mini,Palembang,Sumatera Selatan,Sumatera,2019-06-12,-2.9543931,104.7037437,MGR0084,1
+S085,UBL Retail Deli Serdang 85,Physical,Deli Serdang,Sumatera Utara,Sumatera,2023-06-10,3.695843,98.6709559,MGR0085,1
+S086,UBL Retail Medan 86,Physical,Medan,Sumatera Utara,Sumatera,2018-10-11,3.5122009,98.5274809,MGR0086,1
+S087,UBL Retail Cirebon 87,Physical,Cirebon,Jawa Barat,Jawa Barat,2016-10-31,-6.9216181,107.5585934,MGR0087,1
+S088,UBL Retail Palembang 88,Mini,Palembang,Sumatera Selatan,Sumatera,2015-12-17,-2.9494356,104.8529337,MGR0088,1
+S089,UBL Retail Makassar 89,Mini,Makassar,Sulawesi Selatan,Sulawesi,2015-12-09,-5.1176566,119.3632987,MGR0089,0
+S090,UBL Retail Makassar 90,Physical,Makassar,Sulawesi Selatan,Sulawesi,2016-06-18,-5.123675,119.2292358,MGR0090,1
+S091,UBL Retail Tangerang Selatan 91,Mini,Tangerang Selatan,Banten,Jabodetabek,2018-05-08,-6.2424784,106.7252844,MGR0091,1
+S092,UBL Retail Surabaya 92,Physical,Surabaya,Jawa Timur,Jawa Timur,2018-11-25,-7.3378868,112.729606,MGR0092,0
+S093,UBL Retail Sidoarjo 93,Physical,Sidoarjo,Jawa Timur,Jawa Timur,2015-03-06,-7.5460302,112.3841104,MGR0093,1
+S094,UBL Retail Makassar 94,Physical,Makassar,Sulawesi Selatan,Sulawesi,2016-07-26,-5.2127067,119.357994,MGR0094,1
+S095,UBL Retail Medan 95,Physical,Medan,Sumatera Utara,Sumatera,2020-04-13,3.6085605,98.5804813,MGR0095,1
+S096,UBL Retail Serang 96,Physical,Serang,Banten,Jabodetabek,2018-09-11,-6.2131806,106.4029468,MGR0096,1
+S097,UBL Retail Makassar 97,Physical,Makassar,Sulawesi Selatan,Sulawesi,2017-09-03,-5.185223,119.2710928,MGR0097,1
+S098,UBL Retail Denpasar 98,Mini,Denpasar,Bali,Bali-Nusra,2019-07-21,-8.3656478,115.2997292,MGR0098,1
+S099,UBL Retail Surabaya 99,Mini,Surabaya,Jawa Timur,Jawa Timur,2020-01-01,-7.3576536,112.8099238,MGR0099,1
+S100,UBL Retail Badung 100,Physical,Badung,Bali,Bali-Nusra,2022-09-30,-8.7694413,115.264587,MGR0100,1
