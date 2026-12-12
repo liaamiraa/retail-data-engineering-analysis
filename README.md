@@ -40,6 +40,20 @@ The project uses a Synthetic Retail dataset consisting of five main tables.
 | Orders | 300,900 |
 | Order Items | 1,203,600 |
 
+## Entity Relationship Diagram (ERD)
+
+The following diagram illustrates the logical relationships between the five retail datasets.
+
+```mermaid
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    STORES ||--o{ ORDERS : receives
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : includes
+```
+
+The relational structure supports data integration and transaction-level analysis across customers, stores, orders, and products.
+
 ## Methodology
 
 1. Data Understanding and Data Modeling
