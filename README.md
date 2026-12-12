@@ -75,6 +75,14 @@ The relational structure supports data integration and transaction-level analysi
 | Highest Revenue Combination | Palembang - Personal Care |
 | Highest Revenue | IDR 37.74 Billion |
 
+## Data Visualization
+
+### Top 10 Revenue by City and Product Category
+
+![Top 10 Revenue](./images/top_10_revenue.png)
+
+The chart highlights the ten city and product category combinations with the highest total revenue, providing insights into regional sales performance and product demand.
+
 ## Business Insights
 
 - Palembang's Personal Care category generated the highest revenue in the analyzed dataset.
